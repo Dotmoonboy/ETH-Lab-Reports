@@ -1,72 +1,72 @@
 {
   "status": "RUN_OK",
-  "generated_utc": "2026-12-19T22:56:22.129550+00:00",
+  "generated_utc": "2026-12-20T01:48:55.499422+00:00",
   "symbol": "ETHUSDT",
-  "latest_closed_candle_utc": "2026-12-19T21:00:00+00:00",
-  "latest_close_usdt": 1561.58,
-  "new_fills": 0,
-  "benchmark_buy_hold_usdt": 6272.2117,
-  "benchmark_return_pct": -37.2779,
+  "latest_closed_candle_utc": "2026-12-20T00:00:00+00:00",
+  "latest_close_usdt": 1563.62,
+  "new_fills": 1,
+  "benchmark_buy_hold_usdt": 6280.4055,
+  "benchmark_return_pct": -37.1959,
   "portfolios": [
     {
       "strategy": "D Trend",
-      "cash_usdt": 4402.9237,
-      "eth": 3.25489221,
-      "nav_usdt": 9485.6983,
-      "pnl_usdt": -514.3017,
-      "fills_total": 37,
-      "return_pct": -5.143,
-      "drawdown_pct": -5.6308
+      "cash_usdt": 4202.9237,
+      "eth": 3.38277655,
+      "nav_usdt": 9492.3008,
+      "pnl_usdt": -507.6992,
+      "fills_total": 38,
+      "return_pct": -5.077,
+      "drawdown_pct": -5.5652
     },
     {
       "strategy": "B Fixed Grid",
       "cash_usdt": 2000.0,
       "eth": 4.10037397,
-      "nav_usdt": 8403.062,
-      "pnl_usdt": -1596.938,
+      "nav_usdt": 8411.4267,
+      "pnl_usdt": -1588.5733,
       "fills_total": 52,
-      "return_pct": -15.9694,
-      "drawdown_pct": -16.8645
+      "return_pct": -15.8857,
+      "drawdown_pct": -16.7817
     },
     {
       "strategy": "E Mean Reversion",
       "cash_usdt": 3509.7562,
       "eth": 3.1166941,
-      "nav_usdt": 8376.7234,
-      "pnl_usdt": -1623.2766,
+      "nav_usdt": 8383.0814,
+      "pnl_usdt": -1616.9186,
       "fills_total": 172,
-      "return_pct": -16.2328,
-      "drawdown_pct": -17.1423
+      "return_pct": -16.1692,
+      "drawdown_pct": -17.0794
     },
     {
       "strategy": "C2 Regime Grid",
       "cash_usdt": 3824.6613,
       "eth": 2.811694062,
-      "nav_usdt": 8215.3465,
-      "pnl_usdt": -1784.6535,
+      "nav_usdt": 8221.0824,
+      "pnl_usdt": -1778.9176,
       "fills_total": 62,
-      "return_pct": -17.8465,
-      "drawdown_pct": -18.1649
+      "return_pct": -17.7892,
+      "drawdown_pct": -18.1077
     },
     {
       "strategy": "F Switching",
       "cash_usdt": 3500.0,
       "eth": 2.658586673,
-      "nav_usdt": 7651.5958,
-      "pnl_usdt": -2348.4042,
+      "nav_usdt": 7657.0193,
+      "pnl_usdt": -2342.9807,
       "fills_total": 59,
-      "return_pct": -23.484,
-      "drawdown_pct": -24.5413
+      "return_pct": -23.4298,
+      "drawdown_pct": -24.4878
     },
     {
       "strategy": "A2 Adaptive Grid",
       "cash_usdt": 2500.0,
       "eth": 3.212075441,
-      "nav_usdt": 7515.9128,
-      "pnl_usdt": -2484.0872,
+      "nav_usdt": 7522.4654,
+      "pnl_usdt": -2477.5346,
       "fills_total": 80,
-      "return_pct": -24.8409,
-      "drawdown_pct": -26.2312
+      "return_pct": -24.7753,
+      "drawdown_pct": -26.1668
     }
   ],
   "note": "PAPER ONLY. Strategy signals are simplified research proxies, not full blueprint. Next-bar open execution. No real orders."
