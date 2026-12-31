@@ -1,8 +1,8 @@
 {
   "status": "RUN_OK",
-  "generated_utc": "2026-12-31T01:38:12.698245+00:00",
+  "generated_utc": "2026-12-31T09:15:54.840062+00:00",
   "symbol": "ETHUSDT",
-  "latest_closed_candle_utc": "2026-12-31T00:00:00+00:00",
+  "latest_closed_candle_utc": "2026-12-31T08:00:00+00:00",
   "latest_close_usdt": 1636.48,
   "new_fills": 0,
   "benchmark_buy_hold_usdt": 6573.0536,
